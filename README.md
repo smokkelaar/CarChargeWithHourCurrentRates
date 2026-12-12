@@ -1,5 +1,7 @@
 # CarChargeWithHourCurrentRates
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#ev-and-energy`. Dutch and English are welcome.
+
 
 create a map website in de mainfolder, and enter your tesla credentials
 
